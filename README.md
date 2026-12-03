@@ -1,6 +1,2 @@
-<div style="width:400px; length:550px; padding:5px; color:black; background-image:url('breakfast-eggs-and-bacon.jpg');">
+<div style="width:400px; length:550px; padding:5px; color:black; background-color:yellow;">
   Hi
-</div>
-<div style="width:300px; height:200px; color:white; background-color:black;">
-   <p>Hello, kitty.
-</div>
