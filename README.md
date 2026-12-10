@@ -13,6 +13,6 @@
     </ul>
 <div>
 
-<div style="width:400px; height:550px; padding:10px; color:black; border:5px; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
+<div style="width:400px; height:550px; padding:10px; color:black; border-width:medium; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
     <h2 style="background-color:white; position:center;">LUNCH</h2>
 </div>
