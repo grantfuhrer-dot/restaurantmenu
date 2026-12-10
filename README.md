@@ -11,6 +11,7 @@
       <li style="background-color:white;">Sausage</li>
         <li style="background-color:white;">Hashbrowns</li>
     </ul>
+</div>
 <div>
 
 <div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
