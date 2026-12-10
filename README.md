@@ -1,4 +1,4 @@
-<div style="width:400px; height:550px; padding:10px; color:black; background-image:url('images/breakfast-eggs-and-bacon.jpg'); background-size:cover;">
+<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; background-image:url('images/breakfast-eggs-and-bacon.jpg'); background-size:cover;">
     <h1 style="background-color:white;">BREAKFAST</h1> <br>
     <p style="background-color:white;">Your choice of breakfast can be a combination of three of the following foods:</p>
     <ul style="list-style-type: square;">
