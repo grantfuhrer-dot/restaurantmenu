@@ -4,7 +4,7 @@
     <ul style="list-style-type: square;">
       <li style="background-color:white;">Bacon</li> 
       <li style="background-color:white;">Eggs</li>
-      <li style="background-color:white;"i>Toast</li>
+      <li style="background-color:white;">Toast</li>
       <li style="background-color:white;">Pancakes</li>
       <li style="background-color:white;">Waffles</li>
       <li style="background-color:white;">French Toast</li>
