@@ -26,6 +26,6 @@
     </ul>
 </div>
 <br>
-<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-justin-choi-3335201-6372603.jpg');">
+<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-justin-choi-3335201-6372603.jpg'); background-size:cover;">
     
 </div>
