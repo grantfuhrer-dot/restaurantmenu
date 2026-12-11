@@ -22,5 +22,6 @@
         <li><b>Hot Sandwiches:</b> Turkey, Ham, BLT, Grilled Cheese, Cheesesteak</li>
         <li><b>Wraps:</b> BLT, Chicken Bacon Ranch, Turkey, Ham</li>
         <li><b>Soups:</b> Tomato, Chicken Noodle, Broccoli, French Onion</li>
+        <li><b>Pasta:</b> Spaghetti, Chicken Alfredo, Mac & Cheese, Baked Ziti, Lasagna</li>
     </ul>
 </div>
