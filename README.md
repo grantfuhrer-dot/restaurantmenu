@@ -18,7 +18,9 @@
 <div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
     <h1 style="background-color:rgba(255,255,255,0.5);">LUNCH</h1>
     <ul style="list-style-type: square; background-color:rgba(255,255,255,0.5)">
-        <li>Cold Subs: Turkey, Ham, BLT, Tuna, Chicken</li>
-        <li>Hot Sandwiches: Turkey, Ham, BLT, Grilled Cheese, Cheesesteak</li>
+        <li><b>Cold Subs:</b> Turkey, Ham, BLT, Tuna, Chicken</li>
+        <li><b>Hot Sandwiches:</b> Turkey, Ham, BLT, Grilled Cheese, Cheesesteak</li>
+        <li><b>Wraps:</b> BLT, Chicken Bacon Ranch, Turkey, Ham</li>
+        <li><b>Soups:</b> Tomato, Chicken Noodle, Broccoli, French Onion</li>
     </ul>
 </div>
