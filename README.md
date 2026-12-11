@@ -25,6 +25,6 @@
         <li><b>Pasta:</b> Spaghetti, Chicken Alfredo, Mac & Cheese, Baked Ziti, Lasagna</li>
     </ul>
 </div>
-<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url(''); background-size:cover;">
+<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-justin-choi-3335201-6372603.jpg'); background-size:cover;">
     
 </div>
