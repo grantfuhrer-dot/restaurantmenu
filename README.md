@@ -16,5 +16,5 @@
 <div>
 
 <div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
-    <h2 style="background-color:rgba(255,255,255,0.5);">LUNCH</h2>
+    <h1 style="background-color:rgba(255,255,255,0.5);">LUNCH</h1>
 </div>
