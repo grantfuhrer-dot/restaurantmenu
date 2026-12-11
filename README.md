@@ -1,4 +1,4 @@
-<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; background-image:url('images/breakfast-eggs-and-bacon.jpg'); background-size:cover;">
+<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/breakfast-eggs-and-bacon.jpg'); background-size:cover;">
     <h1 style="background-color:rgba(255,255,255,0.5);">BREAKFAST</h1> <br>
     <p style="background-color:rgba(255,255,255,0.5);">Your choice of breakfast can be a combination of three of the following foods:</p>
     <ul style="list-style-type: square; background-color:rgba(255,255,255,0.5)">
@@ -15,6 +15,6 @@
 <br>
 <div>
 
-<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
+<div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-ubeydulah-besir-koroglu-2155166096-35382036.jpg'); background-size:cover; background-position:center;">
     <h2 style="background-color:rgba(255,255,255,0.5);">LUNCH</h2>
 </div>
