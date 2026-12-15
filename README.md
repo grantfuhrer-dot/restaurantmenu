@@ -37,4 +37,5 @@
         <li><b>Meatloaf - </b>Served with mashed potatoes and gravy.</li>
         <li><b>Steak - </b>Served to your liking with steak sauce.</li>
         <li><b>BBQ Ribs - </b>Options include dry rub, mild, or spicy.</li>
+    </ul>
 </div>
