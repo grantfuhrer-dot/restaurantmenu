@@ -29,12 +29,12 @@
 <div style="width:400px; height:550px; padding:10px; color:black; border-style:solid; border-width:medium; margin:15px; background-image:url('images/pexels-justin-choi-3335201-6372603.jpg'); background-size:cover; background-position:left;">
     <h1 style="background-color:rgba(255,255,255,0.5);">DINNER</h1> <br>
     <ul style="list-style-type: square; background-color:rgba(255,255,255,0.5)">
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li><b>Hamburger - </b>Comes with lettuce, tomato, ketchup, mustard, and pickles.</li>
+        <li><b>Cheeseburger - </b>Comes with lettuce, tomato, ketchup, mustard, and pickles.</li>
+        <li><b>Chicken Strips & Macaroni - </b>Served with a sauce of your choice.</li>
+        <li><b>Grilled Cheese - </b>Comes with tomato soup and dill pickles.</li>
+        <li><b>Pizza - </b>Personal, deep dish, or stuffed crust.</li>
+        <li><b>Meatloaf - </b>Served with mashed potatoes and gravy.</li>
+        <li><b>Steak - </b>Served to your liking with steak sauce.</li>
+        <li><b>BBQ Ribs - </b>Options include dry rub, mild, or spicy.</li>
 </div>
